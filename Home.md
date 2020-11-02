@@ -1,0 +1,22 @@
+# Final Game
+Names Here
+***
+This is a paragraph about the project
+
+***
+Week 1 Tasks
+Art
+* Scale
+* Character Sprite
+* Weapon Sprites: 2 weapons pistol and galeforce, galeforce sprite should be circular
+* Bullet & Ammo Sprites: Matching ammo for the weapons.
+
+
+***
+Coding
+* Rotating body: Top half points towards mouse while bottom half points toward the walking direction. Half circle rotation from the front. 
+* Ammo for weapons: Should gather ammo on a collision
+* Throwable weapon: Press G to throw a weapon. The thrown weapon should be affected by gravity and other rigid bodies but should travel indefinitely until it hits something. Thrown weapons should not despawn. 
+* Camera follow: The camera should be attached to the player for now. 
+* Reorganize Main Scene:
+* Fix Enemy Pathing: Enemies are currently moving to the wrong grid spot using the A* pathfinding. The reason seems to be based upon the start location of the grid and the player. 
