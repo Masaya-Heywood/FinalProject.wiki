@@ -7,7 +7,7 @@ This is a paragraph about the project
 Week 1 Tasks
 Art
 * Scale
-* Character Sprite
+* Character Sprite: 2 sprites, one for upper body one for lower body
 * Weapon Sprites: 2 weapons pistol and galeforce, galeforce sprite should be circular
 * Bullet & Ammo Sprites: Matching ammo for the weapons.
 
