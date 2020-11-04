@@ -2,6 +2,7 @@
 Names Here
 ***
 This page acts as a weekly brief for the most pressing tasks for this project. 
+Pinterest for visuals: https://www.pinterest.com/brydony/final-project-board/
 
 ***
 Week 1 Tasks
