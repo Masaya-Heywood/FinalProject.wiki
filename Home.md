@@ -1,7 +1,7 @@
 # Final Game
 Names Here
 ***
-This is a paragraph about the project
+This page acts as a weekly brief for the most pressing tasks for this project. 
 
 ***
 Week 1 Tasks
