@@ -17,7 +17,7 @@ Coding
 * Rotating body: Top half points towards mouse while bottom half points toward the walking direction. Half circle rotation from the front. 
 * Ammo for weapons: Should gather ammo on a collision
 * Throwable weapon: Press G to throw a weapon. The thrown weapon should be affected by gravity and other rigid bodies but should travel indefinitely until it hits something. Thrown weapons should not despawn. 
-* Camera follow: The camera should be attached to the player for now. 
+* Camera follow: The camera follows the player for now
 * Reorganize Main Scene:
 * Fixing mouse cursor.
 * Fix Enemy Pathing: Enemies are currently moving to the wrong grid spot using the A* pathfinding. The reason seems to be based upon the start location of the grid and the player. 
