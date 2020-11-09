@@ -1,4 +1,3 @@
-# Week 2 Brief for Game
 ## General Things:
 * Long term goals
 * Sprites and Code
