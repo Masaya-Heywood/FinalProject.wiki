@@ -24,6 +24,7 @@ Coding
 * Fix Enemy Pathing: Enemies are currently moving to the wrong grid spot using the A* pathfinding. The reason seems to be based upon the start location of the grid and the player. 
 
 ***
+Week 4
 taiyo create tiles for tile map system/tiles for rounded corners
 taiyo check enemy error - null object?
 taiyo look at animator for weapon animations
