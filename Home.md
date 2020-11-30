@@ -88,4 +88,7 @@ pixelated blood - 3d sphere --> 2d rectangle; purple for enemy and red for human
 delete bullet after enemy collision
 windows
 
-3 scenes that have transitions - take from 1st level so we don't do it from scratch
+scenes that have transitions - take from 1st level so we don't do it from scratch
+Level 1 - 1 scene
+Level 2 - 2-3 scenes
+Level 3 - 3 scenes with boss enemy and spawn 1st level enemies
