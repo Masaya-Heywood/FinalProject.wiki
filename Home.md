@@ -87,6 +87,7 @@ weapon UI in order with 1,2,3,4
 pixelated blood - 3d sphere --> 2d rectangle; purple for enemy and red for human
 delete bullet after enemy collision
 windows
+fog of war; enemies coming out of the shadows
 
 scenes that have transitions - take from 1st level so we don't do it from scratch
 Level 1 - 1 scene
