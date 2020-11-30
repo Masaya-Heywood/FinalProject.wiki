@@ -90,6 +90,7 @@ windows
 fog of war; enemies coming out of the shadows
 dialogue system - background premise at beginning of game
 win/end screen
+keep ammo and weapons from each scene
 
 scenes that have transitions - take from 1st level so we don't do it from scratch
 Level 1 - 1 scene
