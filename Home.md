@@ -88,6 +88,8 @@ pixelated blood - 3d sphere --> 2d rectangle; purple for enemy and red for human
 delete bullet after enemy collision
 windows
 fog of war; enemies coming out of the shadows
+dialogue system - background premise at beginning of game
+win/end screen
 
 scenes that have transitions - take from 1st level so we don't do it from scratch
 Level 1 - 1 scene
